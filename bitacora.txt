@@ -1,0 +1,15 @@
+Cuando intenté ejecutar el archivo me salió  Error leyendo confidencial.sh: Permiso denega                                                                        
+Cuando intenté leerlo con cat, me salió cat: confidencial.sh: Permiso denegado
+
+Cuando intenté editarlo con nano me salió nano: confidencial.sh: Permiso denegado
+
+Elección de número octal:
+Primera cifra (user) = 6 (Permiso de lectura y escritura)
+Segunda cifra (group) = 4 (Permiso de lectura)
+Tercera cifra (others) = 0 (Sin permisos)
+
+
+Cuando intento borrar un archivo en una carpeta con sólo permisos de lectura:
+rm: no se puede borrar './CajaFuerte/oro.txt': Permiso denegado
+
+Los permisos funcionan de manera jerarquica, siendo la carpeta, lo principal, si la carpeta contiene un archivo con permisos 777, pero la carpeta carece de permisos, no se puede acceder a dicho archivo. 

@@ -1,0 +1,39 @@
+mkdir Taller4_000148696
+  557  cd Taller4_000148696/
+  558  cat Evidencias.txt
+  559  cat > Evidencias.txt
+  560  echo 'echo 'Acceso concedido'' > confidencial.sh
+  561  cat > bitacora.txt
+  562  chmod 000 confidencial.sh 
+  563  cat confidencial.sh
+  564  bash confidencial.sh 
+  565  nano confidencial.sh 
+  566  cat > bitacora.txt 
+  567  chmod 640 confidencial.sh
+  568  cat >> bitacora.txt
+  569  mkdir CajaFuerte
+  570  chmod 777 CajaFuerte/
+  571  cd CajaFuerte/
+  572  cat oro.txt
+  573  cat > oro.txt
+  574  chmod 400 oro.txt 
+  575  cd ..
+  576  chmod 444 CajaFuerte/
+  577  rm ./CajaFuerte/oro.txt 
+  578  cat >> bitacora.txt 
+  579  cat > perfil_sistema.sh
+  580  cat > datos1.txt datos2.txt datos3.txt
+  581  cat >  datos2.txt
+  582  cat >  datos3.txt
+  583  cat > organizador.sh
+  584  bash perfil_sistema.sh 
+  585  nano organizador.sh 
+  586  cat > datos1.txt
+  587  cat >  datos2.txt
+  588  cat >  datos3.txt
+  589  nano organizador.sh 
+  590  cat > datos1.txt
+  591  cat >  datos2.txt
+  592  cat >  datos3.txt
+  593  history
+
